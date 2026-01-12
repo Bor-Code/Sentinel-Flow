@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+requests
+psutil
+scapy
+sqlalchemy
+watchdog
+pywin32
+pypiwin32
